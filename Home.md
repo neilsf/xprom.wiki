@@ -22,6 +22,6 @@ XPROM supports four basic types, just like PROMAL does and they are called the s
 
 ## Libraries
 
-As XPROM doesn't depend on an environment, the `LIBRARY` and is auto-included during compilation without the need of the implicit `INCLUDE LIBRARY` statement. `NOREAL` is not necessary as the XPROM compiler can decide what to include in order to make the compiled program as small as possible.
+As XPROM doesn't depend on an environment, the `LIBRARY` is auto-included during compilation without the need of an implicit `INCLUDE LIBRARY` statement. `NOREAL` is not necessary because the XPROM compiler can decide what to include in order to make the compiled program as small as possible.
 
 # Getting started
