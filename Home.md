@@ -14,7 +14,7 @@ It is. The primary difference is that while the original PROMAL compiler produce
 
 ## Indentation
 
-After a lot of pondering, I decided to drop mandatory indentation (PROMAL featured it just like Python). The reason is simple: it made language parsing very difficult and I wanted a clean way to parse XPROM code. To overcome this, there are some new keywords: `END IF`, `END FOR`, `END WHILE`, `END CHOOSE` and `END REPEAT`.
+After a lot of pondering, I decided to drop mandatory indentation (PROMAL requires you to use indentation as a language feature just like Python does). The reason is simple: it made grammar parsing very difficult and I wanted a context free way to parse XPROM source code. To overcome this, there are some new keywords: `END IF`, `END FOR`, `END WHILE`, `END CHOOSE` and `END REPEAT`. On the other hand, XPROM source code can be freely indented!
 
 ## Variable types
 
