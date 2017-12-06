@@ -18,6 +18,10 @@ After a lot of pondering, I decided to drop mandatory indentation (PROMAL featur
 
 ## Variable types
 
-XPROM supports four basic types, just like PROMAL does and they are called the same: `BYTE`, `WORD`, `INT` and `REAL`. The difference is in the latter two: XPROM's ints are 24-bit signed integers (instead of 16) and reals are 5-byte floating-point numbers stored in Excess-128 notation contrary to PROMAL's 6-byte IEEE-format reals. This makes type casting a little bit different.
+XPROM supports four basic types, just like PROMAL does and they are called the same: `BYTE`, `WORD`, `INT` and `REAL`. The difference is in the latter two: XPROM's ints are 24-bit signed integers (instead of 16) and reals are 5-byte floating-point numbers stored in Excess-128 notation contrary to PROMAL's 6-byte IEEE-format reals. This makes type casting a bit different.
+
+## Libraries
+
+As XPROM doesn't depend on an environment, the `LIBRARY` and is auto-included during compilation without the need of the implicit `INCLUDE LIBRARY` statement. `NOREAL` is not necessaty as the XPROM compiler can decide what to include in order to make the compiled program as small as possible.
 
 # Getting started
